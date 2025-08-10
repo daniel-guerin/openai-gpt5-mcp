@@ -1,0 +1,30 @@
+{
+  "name": "openai-gpt5-mcp",
+  "version": "1.1.0",
+  "description": "MCP server for GPT-5 via OpenAI (stdio, ESM)",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node ./dist/server.js",
+    "dev": "tsx ./src/server.ts",
+    "inspect": "npx @modelcontextprotocol/inspector --server \"node\" -- \"./dist/server.js\"",
+    "inspect:dev": "npx @modelcontextprotocol/inspector --server \"npx\" -- \"tsx\" \"./src/server.ts\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.17.2",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.2.1",
+    "tsx": "^4.20.3",
+    "typescript": "^5.9.2"
+  }
+}
